@@ -89,6 +89,7 @@ My research interest includes:
 -	J. Xian, J. Ma, H. Wu, Y. Yang, X. Mei, X. Chen, and <b>Y. Zhang</b>, “A Marine Search and Rescue Wireless Sensor Network Communication Method, Device and Storage Medium”, CN Patent, 202210840637.6. (Granted)
 
 # 🎖 Honors and Awards
+- *2026* Awarded the title of “ Dual-Qualified and Dual-Capable Teacher.”
 - *2025* Selected for Changzhou Longcheng Talent Program – Young Talents Support Project.
 - *2023* Win the Outstanding Research Award.
 - *2022* Win the Outstanding Research Award.
@@ -120,11 +121,14 @@ My research interest includes:
 - Reviewer of Results in Engineering
 - Reviewer of Journal of Traffic and Transportation Engineering-English Edition
 - Reviewer of Ocean Engineering
+- Reviewer of Ad Hoc Networks
 - Reviewer of Digital Signal Processing
+- Reviewer of Pervasive and Mobile Computing
 - Reviewer of Sustainable Computing: Informatics and Systems
 - Reviewer of Systems Science & Control Engineering
 - Reviewer of Journal of Supercomputing
 - Reviewer of Annals of Telecommunications
+- Reviewer of KSII Transactions on Internet and Information Systems
 -	Reviewer of Concurrency and Computation: Practice and Experience
 -	Reviewer of IEEE Sensors Letters
 -	Reviewer of Photonics
@@ -132,22 +136,40 @@ My research interest includes:
 -	Reviewer of Electronics
 
 # 📚 Teaching
+### course
+---
 - Literature Retrieval and Scientific Paper Writing, 2024-2025-2
 - Basics of Computer Circuits, 2023-2024-2/2024-2025-2
-- Digital Logic System Course Design, 2023-2024-1/2024-2025-1/2025-2026-1
-- Digital Logic and Digital System Design, 2023-2024-1/2024-2025-1/2025-2026-1
+- Digital Logic System Course Design, 2023-2024-1/2024-2025-1/2025-2026-1/2026-2027-1
+- Digital Logic and Digital System Design, 2023-2024-1/2024-2025-1/2025-2026-1/2026-2027-1
+- Fundamentals of Computer Science and Artificial Intelligence B, 2026-2027-1
+
+### Project
+---
+- Jiangsu Province Innovation Training Project (202411055100Y), "Research on Robust Object Localization and Tracking," May 2024 – May 2025, completed, supervised
+
+### Competition
+---
+- Student  Jiahui Chen won a third prize in the Jiangsu Division of the 2025 Lanqiao Cup, supervised.
+- Students Cong Chen, Tianyu Han, and Zhenzhen Chen won a second prize in the Jiangsu Provincial Division of the 2025 Datang Cup, supervised.
+
+### Teaching book
+---
+- Mei, X., Xian, J., Liang, L.-N., Zhang, Y., Zhang, K., Ma, J., Saeed, N. and Wu, H. Localization in Harsh Environments. In Localization in Wireless Networks. 2026.06. https://doi.org/10.1002/9781394307999.ch10
 
 # 🔥 News
+- Dec. 16, 2026: Our paper entitled “<b>RSSD-Based UAV Secure Localization Against Malicious Attacks</b>” has been accepted in <i>Ain Shams Engineering Journal</i>.
+- Dec. 07, 2026: Our paper entitled “<b>Joint Channel Estimation and Short-Horizon Prediction for Predictive Equalization in Underwater Acoustic MIMO-OFDM Systems</b>” has been accepted in <i>Journal of Communications and Information Networks</i>.
 - Oct. 18, 2026: Our paper entitled “<b>Comparisons of Two RBF-FD Approaches Based on Polyharmonic Splines for Solving the Shallow Water Equations on the Sphere</b>” has been published in <i>Atmosphere</i>.
 - Oct. 15, 2026: Our paper entitled “<b>GaRoNet: Sparse-Recovery-Aided Gated Residual Graph Attention for Limited-Pilot Maritime Millimeter-Wave Massive MIMO Channel Estimation</b>” has been accepted in <i>IEEE Internet of Things Journal</i>.
 - Jul. 13, 2026: Our paper entitled “<b>Quantum-Inspired Bio-Optimization for Robust Received Signal Strength-Based Underwater Target Localization in Noisy Stratified Acoustic Environments</b>” has been published in <i>Journal of Marine Science and Engineering</i>.
 - Apr. 15, 2026: Our paper entitled “<b>Environment-Aware Enhanced Distributed Target Localization in UWOSNs with Unknown Path Loss Exponent and Heavy-Tailed Noise</b>” has been accepted in <i>IEEE Internet of Things Journal</i>.
 - Mar. 20, 2026: Our paper entitled “<b>Polar codes construction and synchronization algorithm for efficient transmission of underwater situational awareness information in autonomous ship navigation</b>” has been accepted in <i>Ocean Engineering</i>.
-- Mar. 9, 2026: Our paper entitled “<b>An Anonymous and Revocable Authentication Scheme with Session Key Agreement for V2R Communications</b>” has been accepted in <i>IEEE Transactions on Vehicular Technology</i>.
+- Mar. 09, 2026: Our paper entitled “<b>An Anonymous and Revocable Authentication Scheme with Session Key Agreement for V2R Communications</b>” has been accepted in <i>IEEE Transactions on Vehicular Technology</i>.
 - Nov. 20, 2025: Our paper entitled “<b>An Efficient and Anonymous Authentication Scheme with Session Key Agreement for Vehicular Ad Hoc Networks</b>” has been accepted in <i>IEEE Transactions on Intelligent Transportation Systems</i>.
-- Jul. 4, 2025: Our paper entitled “<b>Novel robust and accurate localization algorithm for underwater search and rescue wireless sensor networks under unknown marine dynamic environmental factors</b>” has been published in <i>Ocean Engineering</i>.
-- Jul. 3, 2025: Our paper entitled “<b>An Efficient and Revocable PUF-based Authentication Scheme for Secure V2R Mutual Communication in VANETs</b>” has been published in <i>IEEE Internet of Things Journal</i>.
-- Jue. 9, 2025: Our paper entitled “<b>Robust 3D Target Localization in WSNs: A RotQCP Approach for NLOS Mitigation</b>” has been accepted in <i>IEEE Internet of Things Journal</i>.
+- Jul. 04, 2025: Our paper entitled “<b>Novel robust and accurate localization algorithm for underwater search and rescue wireless sensor networks under unknown marine dynamic environmental factors</b>” has been published in <i>Ocean Engineering</i>.
+- Jul. 03, 2025: Our paper entitled “<b>An Efficient and Revocable PUF-based Authentication Scheme for Secure V2R Mutual Communication in VANETs</b>” has been published in <i>IEEE Internet of Things Journal</i>.
+- Jue. 09, 2025: Our paper entitled “<b>Robust 3D Target Localization in WSNs: A RotQCP Approach for NLOS Mitigation</b>” has been accepted in <i>IEEE Internet of Things Journal</i>.
 - Apr. 30, 2025: Our paper entitled “<b>3-D RSSD Localization under Mixed Gaussian Noise and NLOS environments in UWSNs</b>” has been accepted in <i>IEEE Internet of Things Journal</i>.
 - Mar. 13, 2025: Our paper entitled “<b>Robust and Precise Drowning Target Localization under Dual-parameters Uncertainty</b>” has been published in <i>Regional Studies in Marine Science</i>.
 - Feb. 15, 2025: Our paper entitled “<b>Novel Polarization Construction Method and Synchronization Algorithm for Underwater Acoustic Channel Under T-Distribution Noise Environment</b>” has been published in <i>Journal of Marine Science and Engineering</i>.
