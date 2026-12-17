@@ -71,7 +71,6 @@ My research interest includes:
 
 ### Submitted/prepared papers
 ---
--	Y. Zhang, T. A. Gulliver, H. Wu, X. Mei, et. al, “RSSD-Based UAV Secure Localization Against Malicious Attacks,” Ain Shams Engineering Journal, 2025.（under review)
 -	Y. Zhang, et. al, “Maximum Correntropy Criterion Based Target tracking in NLOS UWSNs” (In preparation)
 -	Y. Zhang, et. al, “RSSD Based 3-D Localization under Spoofing Attacks for Internet of Underwater Things” (In preparation)
 
