@@ -136,7 +136,7 @@ My research interest includes:
 -	Reviewer of Electronics
 
 # 📚 Teaching
-### course
+### Course
 ---
 - Literature Retrieval and Scientific Paper Writing, 2024-2025-2
 - Basics of Computer Circuits, 2023-2024-2/2024-2025-2
